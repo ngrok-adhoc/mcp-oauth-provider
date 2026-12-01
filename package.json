@@ -32,10 +32,10 @@
     "pretest": "npm run build"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1176.0",
+    "@aws-sdk/client-s3": "3.1179.0",
     "@hono/node-server": "2.1.11",
-    "@ngrok/ngrok": "1.8.0",
-    "hono": "4.13.21",
+    "@ngrok/ngrok": "1.8.1",
+    "hono": "4.13.23",
     "oidc-provider": "9.15.1",
     "re2js": "2.10.0"
   },
@@ -43,8 +43,8 @@
     "@modelcontextprotocol/client": "2.4.0",
     "@modelcontextprotocol/node": "2.1.2",
     "@modelcontextprotocol/server": "2.4.0",
-    "@types/node": "26.6.6",
-    "@types/oidc-provider": "9.13.1",
+    "@types/node": "26.6.11",
+    "@types/oidc-provider": "9.15.0",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
     "typescript": "7.0.2",
